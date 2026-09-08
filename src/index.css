@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #042827;
+  --color-brand: #05602F;
+  --color-brand-bright: #589B0B;
+  --color-canvas: #F6F8F5;
+  --color-surface: #FFFFFF;
+}
